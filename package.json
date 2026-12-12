@@ -1,0 +1,19 @@
+{
+  "name": "aus-status",
+  "description": "Live 1-10 Australian news sentiment dashboard, API, SVG badge, and rolling trend tracker on Vercel.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/status.test.mjs"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.9.0"
+  },
+  "overrides": {
+    "zod": "^4.6.7"
+  }
+}

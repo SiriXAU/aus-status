@@ -1,0 +1,17 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/api/status" },
+    { "source": "/status", "destination": "/api/status" },
+    { "source": "/status.json", "destination": "/api/status?format=json" },
+    { "source": "/status.txt", "destination": "/api/status?format=text" },
+    { "source": "/status.md", "destination": "/api/status?format=md" },
+    { "source": "/badge.svg", "destination": "/api/status?format=svg" },
+    { "source": "/history.json", "destination": "/api/history" }
+  ],
+  "crons": [
+    {
+      "path": "/api/snapshot",
+      "schedule": "0 12 * * *"
+    }
+  ]
+}
